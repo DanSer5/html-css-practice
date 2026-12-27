@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #b5e2ff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    background-color: #051d40;
+    color: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    padding: 44px 20px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.subtitle {
+    color: #a3f01c;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.title {
+    font-size: 68px;
+    font-weight: 900;
+    line-height: 1.05;
+    margin-bottom: 12px;
+}
+
+/* Исправленный блок даты */
+.date {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 28px;
+}
+
+.button {
+    background-color: #a3f01c;
+    color: #051d40;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 38px;
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #8cd612;
+}
